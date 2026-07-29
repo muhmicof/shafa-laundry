@@ -1,0 +1,54 @@
+/* Landing page styles */
+:root{
+  --primary:#1e88e5;
+  --muted:#6b7280;
+  --text:#111827;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+}
+
+*{box-sizing:border-box}
+
+body{background:var(--bg); color:var(--text);}
+
+.footer{padding:24px;text-align:center;color:var(--muted);}
+
+.landing-hero{
+  display:flex;
+  gap:36px;
+  align-items:center;
+  padding:48px 24px;
+}
+.landing-hero .col-left{flex:1}
+.landing-hero h1{font-size:40px;line-height:1.15;margin-bottom:12px;color:var(--primary)}
+.landing-hero p.lead{color:var(--muted);margin-bottom:18px; font-size:16px; max-width:520px;}
+
+.landing-cta{display:flex;gap:12px;flex-wrap:wrap;}
+.landing-cta a.button{background:var(--primary);color:#fff;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:700;box-shadow:0 10px 20px rgba(30,136,229,.25)}
+.landing-cta a.secondary{background:#fff;border:1px solid #e5e7eb;color:var(--primary);padding:10px 14px;border-radius:12px;text-decoration:none;font-weight:600}
+
+.landing-hero .col-right{width:420px}
+
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px; padding:10px 0;}
+.service-card{
+  background:#fff;
+  padding:16px;
+  border-radius:16px;
+  box-shadow:0 6px 18px rgba(16,24,40,0.06);
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+.service-card img{width:56px;height:56px;}
+.service-card h4{margin:0; font-size:16px;}
+.service-card p{margin:0;color:var(--muted); font-size:13px;}
+
+/* Additional sections for future extension */
+section{scroll-margin-top:90px;}
+
+@media(max-width:800px){
+  .landing-hero{flex-direction:column;text-align:center}
+  .landing-hero .col-right{width:100%}
+  .landing-hero h1{font-size:32px}
+}
+
